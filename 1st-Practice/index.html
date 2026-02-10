@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1st-Practice</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="buttons" >
+   <button id="bag" type="submit"
+    onclick= " cartQuantity += 1 ; document.querySelector('.result').innerText = `Your bag has ${cartQuantity} item`; ">Add to Bag</button>
+  <button class="wishes" type="submit" onclick=" cartQuantity -= 1 ; document.querySelector('.result').innerText = `Your bag has ${cartQuantity} item`" > MOVE TO WISHLIST </button>
+  <button id="bag" type="submit" onclick=" cartQuantity += 2 ;  document.querySelector('.result').innerText = `Your bag has ${cartQuantity} item` " >Add 1+ 1 sale item </button>
+</div>
+  <br><hr>
+
+  <h2 class="result"></h2>
+
+  <hr>
+  
+<script>
+  let cartQuantity = 0;
+</script>
+</body>
+</html>
